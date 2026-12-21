@@ -1,0 +1,9 @@
+{
+  "outputFolder": "Character/Party",
+  "includeSpells": true,
+  "includeEquipment": true,
+  "includeFeatures": true,
+  "includeBackstory": true,
+  "fiveEtoolsEnabled": false,
+  "fiveEtoolsBaseUrl": "https://5e.tools"
+}
